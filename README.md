@@ -26,6 +26,7 @@ flash-card-app/
 ├── main.py
 ├── data/
 │   ├── french_words.csv
+|   |---words_to_learn.csv
 ├── images/
 │   ├── card_front.png
 │   ├── card_back.png
